@@ -15,7 +15,7 @@
 
 I'm **Guishi Wang**, an AI and software engineer focused on turning model capabilities into dependable, verifiable products. I work across LLM applications, retrieval, fact verification, agent workflows, document intelligence, computer vision, and the systems that keep them reliable.
 
-I also contribute focused fixes to open-source projects across AI runtimes, agent tooling, developer infrastructure, and databases. My usual workflow is simple: reproduce the issue, find the root cause, keep the change narrow, and add regression coverage for the edge cases that matter.
+I also contribute tested, root-cause fixes to widely used open-source projects and organizations—including **Microsoft** ([Playwright](https://github.com/microsoft/playwright), [TypeSpec](https://github.com/microsoft/typespec)), **[Dify](https://github.com/langgenius/dify)**, **[DBeaver](https://github.com/dbeaver/dbeaver)**, **[InvokeAI](https://github.com/invoke-ai/InvokeAI)**, **[ECC](https://github.com/affaan-m/ECC)**, **[cc-switch](https://github.com/farion1231/cc-switch)**, and **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)**—spanning AI runtimes, agent tooling, developer infrastructure, and databases. **[View all merged pull requests →](https://github.com/search?q=author%3Aguishiw+is%3Apr+is%3Amerged+-user%3Aguishiw&type=pullrequests)**
 
 - **AI systems & verification:** LLM gateways, provider routing, RAG, agents, fact checking, and auditable evaluation pipelines
 - **Document intelligence:** parsing, semantic retrieval, reranking, and structured review
@@ -32,25 +32,6 @@ I also contribute focused fixes to open-source projects across AI runtimes, agen
 | **[Guishi-Skills](https://github.com/guishiw/Guishi-Skills)** | Reusable agent skills for data analysis, publishing, presentations, research, and codebase understanding. |
 | **[model-switch](https://github.com/guishiw/model-switch)** | OpenAI-compatible LLM gateway with multi-provider routing, rate limits, circuit breaking, queues, auditing, and an admin console. |
 | **[terms-rag](https://github.com/guishiw/terms-rag)** | Offline RAG system for Chinese tender clauses using BGE embeddings, reranking, ChromaDB, and FastAPI. |
-
-## ✅ Merged Open-Source Contributions
-
-Every contribution listed below has been **merged into the upstream project**.
-
-| Project | Merged work |
-| --- | --- |
-| **[InvokeAI](https://github.com/invoke-ai/InvokeAI)** | [#10077](https://github.com/invoke-ai/InvokeAI/pull/10077) retry attempt exclusivity in calibration · [#10076](https://github.com/invoke-ai/InvokeAI/pull/10076) Diffusers Anima LoRA mapping · [#10075](https://github.com/invoke-ai/InvokeAI/pull/10075) DoRA magnitudes on LoKr/LoHa layers · [#10060](https://github.com/invoke-ai/InvokeAI/pull/10060) factorized LyCORIS layouts · [#10059](https://github.com/invoke-ai/InvokeAI/pull/10059) Anima kohya non-block mapping · [#10058](https://github.com/invoke-ai/InvokeAI/pull/10058) FLUX PEFT alpha preservation · [#10050](https://github.com/invoke-ai/InvokeAI/pull/10050) Qwen-Image multimodal token types · [#10049](https://github.com/invoke-ai/InvokeAI/pull/10049) serialized UMT5 tokenizer pipeline for Wan · [#10048](https://github.com/invoke-ai/InvokeAI/pull/10048) convolution-shaped LoHa factors |
-| **[ECC](https://github.com/affaan-m/ECC)** | [#3819](https://github.com/affaan-m/ECC/pull/3819) allow bypass text in Node hook script data · [#3818](https://github.com/affaan-m/ECC/pull/3818) isolate observer project scopes in continuous learning · [#3817](https://github.com/affaan-m/ECC/pull/3817) avoid duplicate Git status refresh in `ecc2` |
-| **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** | [#1742](https://github.com/harry0703/MoneyPrinterTurbo/pull/1742) Redis-backed global task concurrency · [#1743](https://github.com/harry0703/MoneyPrinterTurbo/pull/1743) consistent enum defaults · [#1744](https://github.com/harry0703/MoneyPrinterTurbo/pull/1744) atomic repair of corrupt cached videos |
-| **[DBeaver](https://github.com/dbeaver/dbeaver)** | [#42639](https://github.com/dbeaver/dbeaver/pull/42639) open PostgreSQL partitions from object search · [#42638](https://github.com/dbeaver/dbeaver/pull/42638) resolve wrapped ClickHouse data types |
-| **[cc-switch](https://github.com/farion1231/cc-switch)** | [#9155](https://github.com/farion1231/cc-switch/pull/9155) update `smol-toml` dependency · [#8998](https://github.com/farion1231/cc-switch/pull/8998) restore Codex reasoning effort after re-enabling it |
-| **[Dify](https://github.com/langgenius/dify)** | [#44840](https://github.com/langgenius/dify/pull/44840) enforce dataset service API token scope |
-| **[TypeSpec](https://github.com/microsoft/typespec)** | [#12446](https://github.com/microsoft/typespec/pull/12446) honor custom server option names in `http-client-js` |
-| **[Playwright](https://github.com/microsoft/playwright)** | [#43713](https://github.com/microsoft/playwright/pull/43713) disallow skips in `after` hooks |
-
-<p align="center">
-  <a href="https://github.com/search?q=author%3Aguishiw+is%3Apr+is%3Amerged&type=pullrequests"><strong>View all merged pull requests →</strong></a>
-</p>
 
 ## 🧰 Tech Stack
 
