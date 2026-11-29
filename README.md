@@ -6,9 +6,6 @@
   </picture>
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=Building+reliable+AI+systems;Engineering+LLM%2C+RAG+%26+verification+workflows;Contributing+tested+fixes+to+open+source" alt="Building reliable AI systems and contributing tested fixes to open source" />
-</div>
 
 <p align="center">
   <a href="https://github.com/guishiw?tab=followers"><img src="https://img.shields.io/github/followers/guishiw?label=Followers&style=flat&color=0EA5E9&labelColor=0F172A" alt="GitHub followers" /></a>
