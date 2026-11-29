@@ -15,8 +15,6 @@
 
 I'm **Guishi Wang**, an AI and software engineer focused on turning model capabilities into dependable, verifiable products. I work across LLM applications, retrieval, fact verification, agent workflows, document intelligence, computer vision, and the systems that keep them reliable.
 
-I also contribute tested, root-cause fixes to widely used open-source projects and organizations—including **Microsoft** ([Playwright](https://github.com/microsoft/playwright), [TypeSpec](https://github.com/microsoft/typespec)), **[Dify](https://github.com/langgenius/dify)**, **[DBeaver](https://github.com/dbeaver/dbeaver)**, **[InvokeAI](https://github.com/invoke-ai/InvokeAI)**, **[ECC](https://github.com/affaan-m/ECC)**, **[cc-switch](https://github.com/farion1231/cc-switch)**, and **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)**—spanning AI runtimes, agent tooling, developer infrastructure, and databases. **[View all merged pull requests →](https://github.com/search?q=author%3Aguishiw+is%3Apr+is%3Amerged+-user%3Aguishiw&type=pullrequests)**
-
 - **AI systems & verification:** LLM gateways, provider routing, RAG, agents, fact checking, and auditable evaluation pipelines
 - **Document intelligence:** parsing, semantic retrieval, reranking, and structured review
 - **Applied vision:** object detection, image similarity, and multimodal processing
@@ -32,6 +30,8 @@ I also contribute tested, root-cause fixes to widely used open-source projects a
 | **[Guishi-Skills](https://github.com/guishiw/Guishi-Skills)** | Reusable agent skills for data analysis, publishing, presentations, research, and codebase understanding. |
 | **[model-switch](https://github.com/guishiw/model-switch)** | OpenAI-compatible LLM gateway with multi-provider routing, rate limits, circuit breaking, queues, auditing, and an admin console. |
 | **[terms-rag](https://github.com/guishiw/terms-rag)** | Offline RAG system for Chinese tender clauses using BGE embeddings, reranking, ChromaDB, and FastAPI. |
+
+Beyond my own projects, I also contribute tested, root-cause fixes to widely used open-source projects and organizations—including **Microsoft** ([Playwright](https://github.com/microsoft/playwright), [TypeSpec](https://github.com/microsoft/typespec)), **[Dify](https://github.com/langgenius/dify)**, **[DBeaver](https://github.com/dbeaver/dbeaver)**, **[InvokeAI](https://github.com/invoke-ai/InvokeAI)**, **[ECC](https://github.com/affaan-m/ECC)**, **[cc-switch](https://github.com/farion1231/cc-switch)**, and **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)**—spanning AI runtimes, agent tooling, developer infrastructure, and databases. **[View all merged pull requests →](https://github.com/search?q=author%3Aguishiw+is%3Apr+is%3Amerged+-user%3Aguishiw&type=pullrequests)**
 
 ## 🧰 Tech Stack
 
