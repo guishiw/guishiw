@@ -6,12 +6,6 @@
   </picture>
 </div>
 
-
-<p align="center">
-  <a href="https://github.com/guishiw?tab=followers"><img src="https://img.shields.io/github/followers/guishiw?label=Followers&style=flat&color=0EA5E9&labelColor=0F172A" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=guishiw&label=Profile%20views&color=0EA5E9&style=flat" alt="Profile views" />
-</p>
-
 ## 👋 About Me
 
 I'm **Guishi Wang**, an AI and software engineer focused on turning model capabilities into dependable, verifiable products. I work across LLM applications, retrieval, fact verification, agent workflows, document intelligence, computer vision, and the systems that keep them reliable.
@@ -23,44 +17,45 @@ I'm **Guishi Wang**, an AI and software engineer focused on turning model capabi
 
 ## 🚀 Featured Projects
 
-| Project | What it does |
-| --- | --- |
-| **[geo-verify](https://github.com/guishiw/geo-verify)** | Auditable GEO verification and precheck CLI with sealed prompt sets, multi-channel collection, statistical intervals, cross-channel checks, and tamper-evident evidence bundles. |
-| **[geo-facts](https://github.com/guishiw/geo-facts)** | Fact-verification and pre-publish compliance gate for GEO featuring structured fact bases, claim extraction, bidirectional judging, and judge calibration. |
-| **[clash-verge-widget-macos](https://github.com/guishiw/clash-verge-widget-macos)** | Native SwiftUI desktop widget for Clash Verge Rev on macOS with live traffic stats and verified one-click mode, system proxy, and TUN controls. |
-| **[Guishi-Skills](https://github.com/guishiw/Guishi-Skills)** | Reusable agent skills for data analysis, publishing, presentations, research, and codebase understanding. |
-| **[model-switch](https://github.com/guishiw/model-switch)** | OpenAI-compatible LLM gateway with multi-provider routing, rate limits, circuit breaking, queues, auditing, and an admin console. |
-| **[terms-rag](https://github.com/guishiw/terms-rag)** | Offline RAG system for Chinese tender clauses using BGE embeddings, reranking, ChromaDB, and FastAPI. |
+| Project | Stack | What it does |
+| --- | --- | --- |
+| **[geo-verify](https://github.com/guishiw/geo-verify)** | `Python` `CLI` | Auditable Generative Engine Optimization (GEO) verification CLI with sealed prompt sets, statistical intervals, cross-channel checks, and tamper-evident evidence bundles. |
+| **[geo-facts](https://github.com/guishiw/geo-facts)** | `Python` `LLM` | Pre-publish fact-verification and compliance gate for GEO featuring structured fact bases, claim extraction, bidirectional judging, and judge calibration. |
+| **[clash-verge-widget-macos](https://github.com/guishiw/clash-verge-widget-macos)** | `SwiftUI` `macOS` | Native macOS desktop widget for Clash Verge Rev with live traffic stats and verified one-click mode, system proxy, and TUN controls. |
+| **[Guishi-Skills](https://github.com/guishiw/Guishi-Skills)** | `Agent Skills` | Reusable agent skills for data analysis, publishing, presentations, research, and codebase understanding. |
+| **[model-switch](https://github.com/guishiw/model-switch)** | `TypeScript` `Gateway` | OpenAI-compatible LLM gateway with multi-provider routing, rate limits, circuit breaking, queues, auditing, and an admin console. |
+| **[terms-rag](https://github.com/guishiw/terms-rag)** | `Python` `FastAPI` | Offline RAG system for Chinese tender clauses using BGE embeddings, reranking, ChromaDB, and FastAPI. |
 
 Beyond my own projects, I also contribute tested, root-cause fixes to widely used open-source projects and organizations—including **Microsoft** ([Playwright](https://github.com/microsoft/playwright), [TypeSpec](https://github.com/microsoft/typespec)), **[Dify](https://github.com/langgenius/dify)**, **[DBeaver](https://github.com/dbeaver/dbeaver)**, **[InvokeAI](https://github.com/invoke-ai/InvokeAI)**, **[ECC](https://github.com/affaan-m/ECC)**, **[cc-switch](https://github.com/farion1231/cc-switch)**, and **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)**—spanning AI runtimes, agent tooling, developer infrastructure, and databases. **[View all merged pull requests →](https://github.com/search?q=author%3Aguishiw+is%3Apr+is%3Amerged+-user%3Aguishiw&type=pullrequests)**
 
 ## 🧰 Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java" />
+  <img src="https://img.shields.io/badge/Go-0F172A?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
+  <img src="https://img.shields.io/badge/Swift-0F172A?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift" />
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis" />
+  <img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 
 ## 🤝 Let's Connect
 
-If you're working on **LLM engineering, RAG, evaluation & verification, agents, document intelligence, computer vision, or open-source infrastructure**, feel free to connect through GitHub.
+Interested in collaborating on AI systems, verification tooling, or open-source engineering? Feel free to reach out.
 
 <p>
-  <a href="https://github.com/guishiw"><img src="https://img.shields.io/badge/GitHub-guishiw-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+  <a href="mailto:hi.gswang@gmail.com"><img src="https://img.shields.io/badge/hi.gswang%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Guishi Wang" /></a>
+  <a href="https://github.com/search?q=author%3Aguishiw+is%3Apr+is%3Amerged+-user%3Aguishiw&type=pullrequests"><img src="https://img.shields.io/badge/Merged_OSS_PRs-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View merged open-source pull requests" /></a>
 </p>
 
 <div align="center">
